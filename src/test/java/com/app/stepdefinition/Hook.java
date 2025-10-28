@@ -41,8 +41,7 @@ public class Hook{
 	options.addArguments("--disable-notifications");
 	options.addArguments("--in-cognito");
 	WebDriverManager.chromedriver().setup();
-	driver = new ChromeDriver(options);
-	
+	driver = new ChromeDriver(options);	
 	}
 
 	@After
